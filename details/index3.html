@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    <form action="" method="post">
+        <div>
+            <label for="first">First Name</label>
+            <input type="text" required>
+        </div>
+        <br>
+        <div>
+            <label for="last">Last Name</label>
+            <input type="text" required>
+        </div>
+        <br>
+        <div>
+            <label for="phone">Phone Number</label>
+            <input type="tel" required> 
+        </div>
+        <br>   
+        <div>
+            <input type="password" placeholder="enter complex password" required>
+            <input type="password" placeholder="Confirm password" required>
+        </div>
+        <br>
+        <div>
+              <input type="file">
+        </div>
+        <br>
+        <p>Programming Language You Learn</p>
+        <div>
+            <input type="checkbox" name="Language" id="JavaScript">
+            <label for="JavaScript">Java Script</label>
+            <input type="checkbox" name="Language" id="Java">
+            <label for="Java">Java</label>
+            <input type="checkbox" name="Language" id="C++">
+            <label for="C++">C++</label>
+            <input type="checkbox" name="Language" id="Python">
+            <label for="Python">Python</label>
+        </div>
+        <p>Choose Your Favorite Track</p>
+        <div>
+            <input type="radio" name="Track" id="front" required>
+            <label for="front">Frontend</label>
+            <input type="radio" name="Track" id="back" required>
+            <label for="back">Backend</label>
+            <input type="radio" name="Track" id="sec" required>
+            <label for="sec">security</label>
+            <input type="radio" name="Track" id="data" required>
+            <label for="data">Data Sciense</label>
+        </div> 
+        <br>
+        <div>
+            <select>
+                <option value="Country">Cairo</option>
+                <option value="Country">Giza</option>
+                <option value="Country">Alex</option>
+                <option value="Country">Sohag</option>
+            </select>
+        </div>
+        <br>
+        <p>Write Your Feedback</p>
+        <div>
+            <textarea cols="30px" rows="10px"></textarea>
+        </div>        
+        <br>
+        <div>
+            <input type="reset" value="Reset">
+            <input type="submit" value="Submit">
+        </div>
+    </form>
+</body>
+</html>
